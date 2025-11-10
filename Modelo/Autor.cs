@@ -1,0 +1,15 @@
+﻿namespace SistemPubs.Modelos
+{
+    public class Autor
+    {
+        public string IdAutor { get; set; }
+        public string Apellido { get; set; }
+        public string Nombre { get; set; }
+        public string Telefono { get; set; }
+        public string Direccion { get; set; }
+        public string Ciudad { get; set; }
+        public string Estado { get; set; }
+        public string CodigoPostal { get; set; }
+        public bool Contrato { get; set; }
+    }
+}
